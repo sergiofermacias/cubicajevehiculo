@@ -1,0 +1,23 @@
+Esta carpeta contiene la plantilla de importación Excel para productos.
+
+COLUMNAS REQUERIDAS (nombres exactos en la primera fila):
+- referencia       → Código único del producto (ej: SAM-RF-001)
+- marca            → Nombre de la marca (ej: Samsung)
+- categoria        → Categoría del producto (ej: Nevera)
+- alto             → Alto en centímetros (número)
+- ancho            → Ancho en centímetros (número)
+- largo            → Largo/Profundidad en centímetros (número)
+- peso             → Peso en kilogramos (número)
+- acostado         → ¿Puede ir acostado? (Sí/No)
+- de_lado          → ¿Puede ir de lado? (Sí/No)
+- boca_abajo       → ¿Puede ir boca abajo? (Sí/No)
+- apilable         → ¿Puede apilarse? (Sí/No)
+- max_apilamiento  → Cantidad máxima de apilamiento (número)
+- fragil           → ¿Es frágil? (Sí/No)
+- observaciones    → Observaciones logísticas (texto libre)
+
+NOTAS:
+- La fila 1 debe contener los encabezados exactamente como aparecen arriba
+- Los datos inician desde la fila 2
+- Si una referencia ya existe, se actualizará el registro
+- Si es nueva, se creará un nuevo producto
